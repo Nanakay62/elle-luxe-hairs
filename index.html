@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ellen Luxe Hairs - Luxury Hair Care & Styling</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="header-container">
+            <!-- Logo -->
+            <div class="logo">
+                <a href="index.html">
+                    <img src="C:\Users\nanak\OneDrive\Desktop\NII PROJECT\ELLEN LUXE LOGO.png">
+                </a>
+            </div>
+
+            <!-- Search Bar -->
+            <div class="search-container">
+                <input type="text" class="search-input" placeholder="Search products, styles, colors..." id="searchInput">
+                <button class="search-button" id="searchButton">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                </button>
+            </div>
+            <!-- Navigation -->
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="hair-type.html">Hair Type</a></li>
+                    <li><a href="hair-color.html">Hair Color</a></li>
+                    <li><a href="hair-style.html">Hair Style</a></li>
+                    <li><a href="gifts.html">Gifts</a></li>
+                    <li><a href="men.html">Men</a></li>
+                    <li><a href="sale.html" class="sale-link">Sale</a></li>
+                    <li><a href="cosmetics.html">Cosmetics</a></li>
+                    <li><a href="hairdressing.html">Hairdressing</a></li>
+                    <li><a href="accessories.html">Accessories</a></li>
+                    <li><a href="tools.html">Tools</a></li>
+                </ul>
+            </nav>
+
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Carousel Section -->
+    <section class="hero-carousel">
+        <div class="carousel-container">
+            <div class="carousel-track" id="carouselTrack">
+
+                <!--Video Slide-->
+                 <div class="carousel-slide video" data-type="image">
+                    <video src="C:\Users\nanak\OneDrive\Desktop\NII PROJECT\grok-video-a1d9dfc9-d10a-4385-8e1b-b68bef031f58 (1).mp4" alt="Luxury Hair Salon">
+                    <div class="slide-content">
+                        <h2 class="slide-title">Discover Your Perfect Look</h2>
+                        <p class="slide-text">Premium hair care products for every style</p>
+                        <a href="#products" class="slide-cta">Shop Now</a>
+                    </div>
+                </div>
+                <!-- Slide 1 - Image -->
+                <div class="carousel-slide active" data-type="image">
+                    <img src="C:\Users\nanak\OneDrive\Desktop\NII PROJECT\images\Image_fx (17).png" alt="Luxury Hair Salon">
+                    <div class="slide-content">
+                        <h2 class="slide-title">Discover Your Perfect Look</h2>
+                        <p class="slide-text">Premium hair care products for every style</p>
+                        <a href="#products" class="slide-cta">Shop Now</a>
+                    </div>
+                </div>
+
+                <!-- Slide 2 - Image -->
+                <div class="carousel-slide" data-type="image">
+                    <img src="C:\Users\nanak\OneDrive\Desktop\NII PROJECT\images\Image_fx (19).png" alt="Hair Styling">
+                    <div class="slide-content">
+                        <h2 class="slide-title">Professional Styling Tools</h2>
+                        <p class="slide-text">Salon-quality results at home</p>
+                        <a href="tools.html" class="slide-cta">Explore Tools</a>
+                    </div>
+                </div>
+
+                <!-- Slide 3 - Video (placeholder for video element) -->
+                <div class="carousel-slide" data-type="video">
+                    <video class="carousel-video" loop muted playsinline>
+                        <source src="grok-video-.mp4" type="video/mp4">
+                        <!-- Fallback image if video doesn't load -->
+                        <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=1600&h=800&fit=crop" alt="Hair Care">
+                    </video>
+                    <div class="slide-content">
+                        <h2 class="slide-title">Transform Your Hair</h2>
+                        <p class="slide-text">Expert care for beautiful, healthy hair</p>
+                        <a href="hair-type.html" class="slide-cta">Find Your Type</a>
+                    </div>
+                </div>
+
+                <!-- Slide 4 - Image -->
+                <div class="carousel-slide" data-type="image">
+                    <img src="C:\Users\nanak\OneDrive\Desktop\NII PROJECT\images\Image_fx (21).png" alt="Hair Products">
+                    <div class="slide-content">
+                        <h2 class="slide-title">Exclusive Collections</h2>
+                        <p class="slide-text">New arrivals for the season</p>
+                        <a href="#products" class="slide-cta">View Collection</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Carousel Controls -->
+            <button class="carousel-control prev" id="prevSlide">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="15 18 9 12 15 6"></polyline>
+                </svg>
+            </button>
+            <button class="carousel-control next" id="nextSlide">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+            </button>
+
+            <!-- Carousel Indicators -->
+            <div class="carousel-indicators" id="carouselIndicators"></div>
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="products-section" id="products">
+        <div class="section-header">
+            <h2 class="section-title">Featured Products</h2>
+            <p class="section-subtitle">Handpicked selections for luxurious hair care</p>
+        </div>
+        <!--Seacrh Results Produced Empty-->
+        <p id="noResults" style="display:none; text-align:center; margin-top:20px;">
+    No products found. Try searching for shampoo, oil, serum, mask, spray…
+</p>
+
+        <div class="products-grid">
+            <!-- Product 1 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1571875257727-256c39da42af?w=500&h=500&fit=crop" alt="Hydrating Shampoo">
+                    <div class="product-badge">New</div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Hydrating Luxury Shampoo</h3>
+                    <p class="product-description">Deeply nourishing formula for all hair types</p>
+                    <div class="product-footer">
+                        <span class="product-price">$45.00</span>
+                        <a href="product-1.html" class="product-link">View Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=500&h=500&fit=crop" alt="Hair Serum">
+                    <div class="product-badge sale">Sale</div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Silk Repair Serum</h3>
+                    <p class="product-description">Instant shine and smoothness</p>
+                    <div class="product-footer">
+                        <span class="product-price"><s>$38.00</s> $29.00</span>
+                        <a href="product-2.html" class="product-link">View Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?w=500&h=500&fit=crop" alt="Hair Mask">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Deep Conditioning Mask</h3>
+                    <p class="product-description">Weekly treatment for damaged hair</p>
+                    <div class="product-footer">
+                        <span class="product-price">$52.00</span>
+                        <a href="product-3.html" class="product-link">View Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1522338242992-e1a54906a8da?w=500&h=500&fit=crop" alt="Styling Cream">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Professional Styling Cream</h3>
+                    <p class="product-description">Long-lasting hold with natural finish</p>
+                    <div class="product-footer">
+                        <span class="product-price">$34.00</span>
+                        <a href="product-4.html" class="product-link">View Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1595475884562-073c30d45670?w=500&h=500&fit=crop" alt="Hair Oil">
+                    <div class="product-badge">Bestseller</div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Argan Oil Treatment</h3>
+                    <p class="product-description">Pure nourishment for vibrant hair</p>
+                    <div class="product-footer">
+                        <span class="product-price">$48.00</span>
+                        <a href="product-5.html" class="product-link">View Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1526045478516-99145907023c?w=500&h=500&fit=crop" alt="Heat Protectant">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Heat Protection Spray</h3>
+                    <p class="product-description">Shield your hair from styling damage</p>
+                    <div class="product-footer">
+                        <span class="product-price">$28.00</span>
+                        <a href="product-6.html" class="product-link">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h4>About Ellen Luxe</h4>
+                <p>Premium hair care products and styling solutions for the modern individual.</p>
+            </div>
+            <div class="footer-column">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="shipping.html">Shipping Info</a></li>
+                    <li><a href="returns.html">Returns</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Customer Service</h4>
+                <ul>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="support.html">Support</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="terms.html">Terms & Conditions</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Newsletter</h4>
+                <p>Subscribe for exclusive offers and hair care tips</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Ellen Luxe Hairs. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
